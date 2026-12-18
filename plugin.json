@@ -1,0 +1,17 @@
+{
+  "name": "prj-30-60-90-manager-onboarding",
+  "displayName": "Designing 30-60-90 Day Plans for New Managers and Senior Hires (Thiết kế kế hoạch 30-60-90 ngày cho quản lý và nhân sự cấp cao mới)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-30-60-90-manager-onboarding",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing 30-60-90 Day Plans for New Managers and Senior Hires | Thiết kế kế hoạch 30-60-90 ngày cho quản lý và nhân sự cấp cao mới - Xây dựng lộ trình hội nhập 30-60-90 ngày cân bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-30-60-90-manager-onboarding (Thiết kế kế hoạch 30-60-90 ngày cho quản lý và nhân sự cấp cao mới) to my current task",
+    "Validate inputs and checklist for prj-30-60-90-manager-onboarding"
+  ]
+}
